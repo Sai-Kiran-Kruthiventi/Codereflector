@@ -1,0 +1,6 @@
+{
+  "name": "CodeReflector",
+  "description": "Codebase onboarding, made faster. Upload a GitHub repository or ZIP, index the codebase into a RAG vector store, and ask natural-language questions grounded in your team's own code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
